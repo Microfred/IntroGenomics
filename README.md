@@ -1306,7 +1306,7 @@ Los *for loops* permiten **repetir** una serie de comandos con diferentes *varia
 Sintaxis:
 
 ```
-for i in list; do
+for i in list;do
  command1
  command2
  ..
